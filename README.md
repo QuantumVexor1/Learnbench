@@ -1,94 +1,240 @@
-# Learnbench v2.0
+# Learnbench v2.4
 
-![Version](https://img.shields.io/badge/Version-2.0-596bd8?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-17a6a0?style=flat-square)
-![AI Generated](https://img.shields.io/badge/AI%20Generated-99%25-blueviolet?style=flat-square)
-![Built with](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-orange?style=flat-square)
+**Learnbench** is a browser-based, single-file interactive learning and study 
+environment created by **QuantumVexor1**, 2026. 
 
-**Languages / Sprachen:** [🇬🇧 English](#-english) | [🇩🇪 Deutsch](#-deutsch)
-
----
-
-## 🇬🇧 English
-
-### Overview
-**Learnbench v2.0** is a standalone, single-file web application designed as an all-in-one digital study space. Built entirely in vanilla HTML, CSS, and JavaScript with zero external dependencies, it runs directly in any modern browser and stores all user-created data locally via `localStorage`.
-
-> **AI Transparency Notice:** Approximately **99%** of this codebase was generated with the assistance of Artificial Intelligence.
-
-### Key Features
-* **Mathematics & Scientific Calculator:** Standard arithmetic, parentheses, keyboard input, and expression evaluation.
-* **Physics Lab & Unit Calculator:**
-  * Multi-operand physics calculator supporting up to 5 quantities with automatic SI-unit conversion and dimensional checking.
-  * Dedicated solvers for speed ($v = s/t$), Ohm's law ($U = R \cdot I$), density ($\rho = m/V$), and wave speed ($v = \lambda \cdot f$), plus concise mechanics, thermodynamics, and optics summaries.
-* **Chemistry Suite & Periodic Table:**
-  * Calculators for amount of substance ($n = m/M$), mass concentration, density, and automatic molar mass parsing from chemical formulas (including brackets like `Ca(OH)2`).
-  * Interactive 118-element Periodic Table with search, atomic mass, approximate density, and one-click flashcard creation.
-* **Interactive Flashcards:** Create custom decks or study built-in collections (Formulas, Elements, Geography, History, Biology, Physics, Math, Chemistry) with shuffle and self-assessment modes.
-* **Geography Lab:** Interactive 10-round quiz modes (Country ↔ Capital, Flag recognition, Continent matching) alongside an atlas covering climate zones, plate tectonics, hydrology, and urban geography.
-* **World History Timeline:** Filterable and searchable chronological timeline spanning from the Stone Age to contemporary events, complete with era tags, key terms, and Wikimedia Commons imagery.
-* **Biology & Interactive Body Atlas:** Clickable schematic human body map detailing major organs, paired with study modules on cell biology, microorganisms, genetics, and ecosystems.
-* **Language & Coding References:**
-  * **English Grammar Guide:** Overview of the 12 main tenses, pronouns, question tags, and common mistakes.
-  * **Programming Guide & Coding Studio:** Live sandboxed HTML/CSS/JS previewer plus syntax guides and static code previews for Python, C, Java, C++, and C#.
-* **Productivity & Organization Tools:**
-  * **Rich-Text Editor:** Formatting controls, font sizing, live word counter, and `.txt` export.
-  * **Spreadsheet Table:** Editable cells with custom styling (bold, italic, underline, colors, font size) and `.csv` export.
-  * **Task Manager & Study Timer:** To-do list with progress tracking and a customizable countdown timer with Web Audio API sound alerts and browser notifications.
-* **Customization & Data Portability:** Bilingual UI (`EN` / `DE`), Dark/Light theme toggle, simulated Mobile/Desktop viewport preview, granular data deletion, and full JSON backup export/import.
-
-### Getting Started
-1. Download `index.html`.
-2. Open the file directly in any modern web browser (Chrome, Firefox, Edge, Safari) — no build tools, servers, or internet connection required (except for optional historical images from Wikimedia Commons).
-3. To host on **GitHub Pages**, push `index.html` to your repository and enable GitHub Pages in your repository settings.
-
-### Privacy & Local Storage
-All flashcards, tasks, notes, table entries, and theme/language preferences are stored exclusively in your browser's `localStorage`. No user data is sent to external servers.
-
-### Credits & License
-* **Author:** QuantumVexor1 (2026)
-* **Development:** 99% AI-assisted
-* **License:** Licensed under the **MIT License** — see below for details.
+It combines reference guides, scientific calculators, interactive quizzes, 
+flashcards, and productivity tools in one clean interface. The app is available 
+in **English (EN)** and **German (DE)** with Light and Dark Mode support.
 
 ---
 
-## 🇩🇪 Deutsch
+## ✨ Features
 
-### Überblick
-**Learnbench v2.0** ist eine eigenständige Single-File-Webanwendung und dient als vielseitige digitale Lernumgebung. Die Anwendung basiert vollständig auf reinem HTML, CSS und JavaScript ohne externe Abhängigkeiten, läuft direkt in jedem modernen Browser und speichert alle eigenen Lerninhalte lokal im `localStorage`.
+### 🔬 STEM & Scientific Tools
 
-> **KI-Transparenzhinweis:** Etwa **99 %** dieses Quellcodes wurden mithilfe Künstlicher Intelligenz erstellt.
+* **Scientific Calculator:** 
+  Supports basic arithmetic, parentheses, and keyboard input.
 
-### Hauptfunktionen
-* **Mathematik & Wissenschaftlicher Rechner:** Grundrechenarten, Klammerrechnung, Tastaturunterstützung und direkte Formelauswertung.
-* **Physik-Labor & Einheitenrechner:**
-  * Physikalischer Rechner für bis zu 5 Größen mit automatischer SI-Einheitenumrechnung und Dimensionsprüfung.
-  * Spezialrechner für Geschwindigkeit ($v = s/t$), Ohmsches Gesetz ($U = R \cdot I$), Dichte ($\rho = m/V$) und Wellengeschwindigkeit ($v = \lambda \cdot f$) sowie kompakte Wissenstexte zu Mechanik, Thermodynamik, Elektrizität und Optik.
-* **Chemie-Werkzeuge & Periodensystem:**
-  * Rechner für Stoffmenge ($n = m/M$), Massenkonzentration, Dichte und automatische Berechnung der molaren Masse aus Summenformeln (inkl. Klammern wie `Ca(OH)2`).
-  * Interaktives Periodensystem mit allen 118 Elementen, Suchfunktion, Atommasse, Richtwerten zur Dichte und direkter Übernahme als Karteikarte.
-* **Interaktive Karteikarten:** Eigene Lernkarten erstellen oder integrierte Decks (Formeln, Elemente, Geografie, Geschichte, Biologie, Physik, Mathematik, Chemie) mit Mischfunktion lernen.
-* **Geografie-Labor:** Interaktive Quiz-Runden (Land ↔ Hauptstadt, Flaggen erkennen, Kontinente zuordnen) sowie kompaktes Atlaswissen zu Klimazonen, Plattentektonik, Wasserkreislauf und Stadtgeografie.
-* **Geschichts-Zeitstrahl:** Chronologischer Zeitstrahl von der Steinzeit bis zur Gegenwart mit Epochenfilter, Suchfunktion, Fachbegriffen und eingebundenen Bildern von Wikimedia Commons.
-* **Biologie & Interaktiver Körperatlas:** Klickbare schematische Körpergrafik mit Erklärungen zu wichtigen Organen sowie Lernkarten zu Zellbiologie, Mikroorganismen, Genetik und Ökosystemen.
-* **Sprach- & Programmier-Referenzen:**
-  * **English Grammar:** Zweisprachige Übersicht zu den 12 wichtigsten Zeitformen, Pronomen, Question Tags und typischen Fehlern.
-  * **Programmierbuch & Coding-Studio:** Live-Sandbox-Vorschau für HTML/CSS/JS sowie Grundlagen und Code-Vorschauen für Python, C, Java, C++ und C#.
-* **Produktivitäts- & Organisationswerkzeuge:**
-  * **Texteditor:** Formatierungsoptionen, Schriftgrößenwahl, Live-Wortzähler und `.txt`-Export.
-  * **Tabelle:** Editierbare Zellen mit individueller Formatierung (Fett, Kursiv, Unterstrichen, Farben, Schriftgröße) und `.csv`-Export.
-  * **Aufgabenplaner & Lerntimer:** Aufgabenliste mit Fortschrittsanzeige sowie einstellbarer Countdown-Timer mit akustischem Signal (Web Audio API) und Browser-Benachrichtigung.
-* **Anpassung & Datensicherung:** Zweisprachige Oberfläche (`DE` / `EN`), Dark/Light Mode, umschaltbare Desktop-/Handy-Vorschau, gezieltes Löschen einzelner Datenbereiche sowie vollständiger JSON-Export und -Import.
+* **Mathematics Study Guide:** 
+  Covers foundational topics ranging from number sets, fractions, and equations 
+  to trigonometry, vectors, and probability.
 
-### Installation & Nutzung
-1. Lade die Datei `index.html` herunter.
-2. Öffne die Datei direkt in einem modernen Webbrowser (Chrome, Firefox, Edge, Safari) — es werden weder Server noch Build-Tools benötigt (eine Internetverbindung ist nur für optionale historische Bilder von Wikimedia Commons erforderlich).
-3. Für das Hosting über **GitHub Pages** genügt es, die Datei als `index.html` ins Repository hochzuladen und GitHub Pages in den Einstellungen zu aktivieren.
+* **Physics Lab & Unit-Aware Calculator:** 
+  Includes a multi-operand physical calculator combining up to 5 quantities 
+  with automatic SI base unit conversion and dimensional checking. 
+  Also features dedicated calculators for motion, Ohm's law, density, and 
+  waves, plus structured lessons.
 
-### Datenschutz & Lokale Speicherung
-Alle Karteikarten, Aufgaben, Notizen, Tabellendaten sowie Sprach- und Design-Einstellungen werden ausschließlich lokal im `localStorage` des Browsers gespeichert. Es werden keine persönlichen Daten an externe Server übertragen.
+* **Chemistry Lab & Periodic Table:** 
+  Features calculators for amount of substance ($n = m/M$), mass concentration, 
+  density, and a molar mass parser for chemical formulas (including brackets 
+  like `Ca(OH)2`), alongside an interactive 118-element Periodic Table.
 
-### Credits & Lizenz
-* **Urheber:** QuantumVexor1 (2026)
-* **Entwicklung:** 99 % KI-generiert
-* **Lizenz:** Veröffentlicht unter der **MIT-Lizenz** (siehe unten).
+* **Formula Collection:** 
+  Searchable reference of over 120 formulas across math, physics, and chemistry 
+  that can be added directly to your flashcards.
+
+---
+
+### 🌍 Humanities, Languages & Arts
+
+* **Biology & Interactive Body Atlas:** 
+  Clickable anatomical diagram exploring major human organs, paired with 
+  lessons on cells, genetics, microbiology, evolution, and ecosystems.
+
+* **Geography Lab:** 
+  Four interactive quiz modes (*Country → Capital*, *Capital → Country*, 
+  *Flag Recognition*, and *Continent Matching*) plus an atlas and lessons on 
+  climate, tectonics, and sustainability.
+
+* **World History Timeline:** 
+  Chronological, searchable, and era-filterable timeline spanning from early 
+  human prehistory to the present day.
+
+* **Music History & Theory:** 
+  Lessons covering musical eras from Gregorian chant and Baroque to Jazz, 
+  Hip-Hop, and electronic music.
+
+* **English Grammar Guide:** 
+  Bilingual reference covering the 12 main tenses, pronouns, question tags, 
+  comparisons, and common mistakes.
+
+---
+
+### 🧠 Active Learning & Coding
+
+* **Flashcards:** 
+  Create custom question-and-answer decks or study built-in decks across 
+  9 subjects.
+
+* **Knowledge Quiz:** 
+  Customizable multiple-choice quizzes across 7 school subjects with adjustable 
+  difficulty levels (*Easy*, *Medium*, *Hard*, *Mixed*) and detailed answer 
+  reviews.
+
+* **HTML Live Preview & Programming Studio:** 
+  Live sandboxed HTML renderer plus a multi-language coding guide with syntax 
+  breakdowns and mini-projects for **HTML, Python, C, Java, C++, and C#**.
+
+---
+
+### 📋 Productivity & Data Management
+
+* **Spreadsheet Table:** 
+  Editable grid with cell formatting (bold, italic, underline, colors, font 
+  size) and `.csv` export.
+
+* **Task Manager & Study Timer:** 
+  Simple to-do list with progress tracking on the dashboard and a customizable 
+  countdown timer with audio and browser notifications.
+
+* **Rich-Text Notes:** 
+  Formatting toolbar, live word counter, and `.txt` export.
+
+* **Local-First & Portable:** 
+  All user data is stored locally in `localStorage`. 
+  Supports full JSON backup export/import, selective data deletion, and a 
+  built-in Desktop/Mobile viewport toggle.
+
+---
+
+## 🚀 Getting Started
+
+1. Download or clone the repository.
+2. Open `index.html` (or your Learnbench `.html` file) directly in any 
+   modern web browser.
+3. No build tools, servers, or external dependencies are required. 
+   An internet connection is only needed to load historical images from 
+   Wikimedia Commons.
+
+---
+
+## ⚠️ Disclaimer
+
+Learnbench is designed as a supplementary study and practice aid. 
+It does not replace official teaching materials or professional verification.
+
+Learbench is created with AI
+
+---
+---
+
+# Learnbench v2.4 (Deutsch)
+
+**Learnbench** ist eine browserbasierte, interaktive Lern- und Arbeitsumgebung 
+von **QuantumVexor1**,2026, die vollständig in einer einzigen HTML-Datei läuft. 
+
+Sie vereint Nachschlagewerke, naturwissenschaftliche Rechner, Quizze, 
+Karteikarten und Produktivitätswerkzeuge in einer übersichtlichen Oberfläche – 
+zweisprachig auf **Deutsch (DE)** und **Englisch (EN)** sowie mit Light- und 
+Dark-Mode.
+
+---
+
+## ✨ Funktionen
+
+### 🔬 MINT & Naturwissenschaften
+
+* **Wissenschaftlicher Rechner:** 
+  Unterstützt Grundrechenarten, Klammern und Tastatureingaben.
+
+* **Mathematik-Lernbuch:** 
+  Umfassende Grundlagen von Zahlenbereichen, Brüchen und Gleichungen bis hin 
+  zu Trigonometrie, Vektoren und Stochastik.
+
+* **Physik-Labor & Physikalischer Rechner:** 
+  Kombiniert bis zu 5 physikalische Größen inklusive automatischer Umrechnung 
+  in SI-Basiseinheiten und Dimensionsprüfung. Enthält zudem 
+  Einzelrechner für Bewegung, Ohmsches Gesetz, Dichte und Wellen sowie 
+  kompakte Lektionen.
+
+* **Chemie-Labor & Periodensystem:** 
+  Rechner für Stoffmenge ($n = m/M$), Massenkonzentration, Dichte und molare 
+  Masse aus Summenformeln (inkl. Klammern wie `Ca(OH)2`) sowie ein 
+  interaktives Periodensystem aller 118 Elemente.
+
+* **Formelsammlung:** 
+  Über 120 Formeln aus Mathematik, Physik und Chemie, die per Klick als eigene 
+  Karteikarte gespeichert werden können.
+
+---
+
+### 🌍 Gesellschaft, Sprachen & Kultur
+
+* **Biologie & Interaktiver Körperatlas:** 
+  Interaktive Körpergrafik zu wichtigen Organen sowie Lektionen zu 
+  Zellbiologie, Genetik, Mikroorganismen, Evolution und Ökosystemen.
+
+* **Geografie-Labor:** 
+  Vier interaktive Quiz-Modi (*Land → Hauptstadt*, *Hauptstadt → Land*, 
+  *Flagge erkennen*, *Kontinent zuordnen*) ergänzt durch einen Atlas und 
+  Lektionen zu Klima, Plattentektonik und Nachhaltigkeit.
+
+* **Geschichts-Zeitstrahl:** 
+  Chronologischer, durchsuchbarer und nach Epochen filterbarer Zeitstrahl 
+  von der Steinzeit bis zur Gegenwart.
+
+* **Musikgeschichte & Theorie:** 
+  Lektionen von Gregorianik und Barock bis hin zu Jazz, Hip-Hop und 
+  elektronischer Musik.
+
+* **English Grammar Guide:** 
+  Zweisprachige Übersicht über die 12 wichtigsten Zeitformen, Pronomen, 
+  Question Tags, Steigerungsformen und typische Fehlerquellen.
+
+---
+
+### 🧠 Aktives Lernen & Programmieren
+
+* **Karteikarten:** 
+  Eigene Frage-Antwort-Karten erstellen oder integrierte Decks aus 
+  9 Fachbereichen lernen.
+
+* **Wissensquiz:** 
+  Zufällige Multiple-Choice-Runden aus 7 Schulfächern mit wählbarem 
+  Schwierigkeitsgrad (*Leicht*, *Mittel*, *Schwer*, *Gemischt*) und 
+  detaillierter Auswertung.
+
+* **HTML-Vorschau & Programmierbuch:** 
+  Lokale Sandbox-Vorschau für HTML sowie Grundlagen, Code-Aufbau und 
+  Mini-Projekte für **HTML, Python, C, Java, C++ und C#**.
+
+---
+
+### 📋 Organisation & Datenverwaltung
+
+* **Tabelle:** 
+  Editierbare Tabelle mit Zellenformatierung (Fett, Kursiv, Unterstrichen, 
+  Farben, Schriftgröße) und `.csv`-Export.
+
+* **Aufgaben & Lerntimer:** 
+  Aufgabenliste mit Fortschrittsanzeige auf der Startseite sowie ein 
+  konfigurierbarer Countdown-Timer mit Signalton und Browser-Benachrichtigung.
+
+* **Texteditor:** 
+  Notizbereich mit Formatierungsoptionen, Wortzähler und `.txt`-Export.
+
+* **Lokale Speicherung & Portabilität:** 
+  Alle eigenen Inhalte werden lokal im Browser (`localStorage`) gespeichert. 
+  Mit JSON-Export/Import, gezielter Löschfunktion und umschaltbarer 
+  Desktop-/Handy-Ansicht.
+
+---
+
+## 🚀 Verwendung
+
+1. Repository klonen oder die Datei herunterladen.
+2. Die `.html`-Datei direkt in einem modernen Webbrowser öffnen.
+3. Es sind keine Server, Build-Tools oder Installationen nötig. 
+   Eine Internetverbindung wird lediglich zum Nachladen historischer Bilder von 
+   Wikimedia Commons verwendet.
+
+---
+
+## ⚠️ Hinweis
+
+Learnbench ist eine ergänzende Lernhilfe und ersetzt keine offiziellen 
+Unterrichtsmaterialien oder fachliche Prüfungen.
+
+Learnbench ist KI-generiert
